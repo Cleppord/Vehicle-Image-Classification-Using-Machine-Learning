@@ -1,0 +1,2 @@
+# Vehicle-Image-Classification-Using-Machine-Learning
+Classifies vehicle photos as cars, planes, trains, or boats. Compares PCA + SVM (RBF, linear, polynomial, and sigmoid kernels, with hyperparameter tuning) against a CNN, trained on 3,187 32×32 images from the Kaggle Vehicle Image Classification dataset. Built with scikit-learn and TensorFlow in Google Colab for ECEGR 4750 at Seattle University.
