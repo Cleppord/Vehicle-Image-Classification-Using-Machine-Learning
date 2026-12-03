@@ -17,8 +17,8 @@ Classifies vehicle photos as **cars, planes, trains, or boats**. We compared PCA
 
 ## Files
 
-- `Vehicle_Classification_Paper.pdf`: project paper
-- `Vehicle_Classifier.ipynb`: Colab notebook with all code and results
+- `Machine Learning Project Preliminary Results.pdf`: project paper
+- `Vehicle_Classifier_Simple_With_Outputs.ipynb`: Colab notebook with all code and results
 - `example_airplane.jpg`: example image for the "try your own image" feature
 
 ## How to run
